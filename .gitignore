@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+
+# Conda
+*.conda
+*.condarc
+
+# OS files
+.DS_Store
+Thumbs.db

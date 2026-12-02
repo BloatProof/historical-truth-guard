@@ -1,0 +1,9 @@
+invariant:
+  name: daily_revenue_immutable
+  description: >
+    Once daily revenue is published for a given date,
+    it must not change without an explicit override.
+  rule: published_daily_revenue_must_not_change
+  scope:
+    grain: day
+    metric: total_revenue
